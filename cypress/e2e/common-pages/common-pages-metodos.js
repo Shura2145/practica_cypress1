@@ -24,7 +24,7 @@ export class Metodos{
     }
    return result;
     }
-    static GenerateRamdomPass(length = 10){
+    static GenerateRamdomPass(){
         function genPass(len, upper, nums, special) {
     const lower = "abcdefghijklmnopqrstuvwxyz";
     const upperChars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
